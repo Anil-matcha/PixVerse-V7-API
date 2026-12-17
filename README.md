@@ -11,6 +11,7 @@ Python, JavaScript and curl examples for the PixVerse video API on Muapi, plus a
 - [Image-to-Video-API](https://github.com/Anil-matcha/Image-to-Video-API) — image-to-video endpoints on Muapi
 - [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) — open-source generative media studio built on Muapi
 - [muapi-cli](https://github.com/SamurAIGPT/muapi-cli) — call Muapi models from the terminal
+- [Muse-Video-API](https://github.com/Anil-matcha/Muse-Video-API) — Meta Muse Video 2 examples: text, image and reference to video, plus edit and extend, with native audio ([landing page](https://muapi.ai/muse-video)).
 
 ## V7 status
 
